@@ -1,0 +1,52 @@
+{
+  "port": 3000,
+  "pagesPerCategory": 2,
+  "cacheMinutes": 10,
+  "categories": {
+    "ram": "https://www.ouedkniss.com/informatique-pieces-pc-fixe-ram/{page}?delivery=DELIVERY_AVAILABLE&priceUnit=UNIT&priceRangeMin=100",
+    "ssd": "https://www.ouedkniss.com/informatique-pieces-pc-fixe-disque-dur/{page}?delivery=DELIVERY_AVAILABLE&priceRangeMin=100",
+    "cpu": "https://www.ouedkniss.com/informatique-pieces-pc-fixe-processeur/{page}?delivery=DELIVERY_AVAILABLE&priceRangeMin=100",
+    "gpu": "https://www.ouedkniss.com/informatique-pieces-pc-fixe-carte-graphique/{page}?delivery=DELIVERY_AVAILABLE&priceRangeMin=100"
+  },
+  "news": {
+    "cacheMinutes": 15,
+    "weather": {
+      "name": "Jijel",
+      "lat": 36.48,
+      "lon": 5.44
+    },
+    "feeds": [
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/feeds/all"
+      },
+      {
+        "name": "VideoCardz",
+        "url": "https://videocardz.com/feed"
+      },
+      {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/rss/news"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/rss/"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/gadgets"
+      }
+    ]
+  },
+  "ui": {
+    "dayNight": {
+      "mode": "cycle",
+      "cycleSeconds": 180,
+      "startHour": 18
+    }
+  },
+  "schedule": {
+    "enabled": true,
+    "intervalMinutes": 45
+  }
+}

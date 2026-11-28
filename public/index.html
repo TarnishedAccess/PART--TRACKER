@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PART//TRACKER</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="alternate icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0618">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=JetBrains+Mono:wght@400;600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<canvas id="bg"></canvas><canvas id="fx"></canvas><div class="crt"></div><canvas id="trail"></canvas><div id="xh" aria-hidden="true"><svg viewBox="0 0 32 32"><circle class="ring" cx="16" cy="16" r="8.5"/><path class="tick" d="M16 1.5v8M16 22.5v8M1.5 16h8M22.5 16h8"/><circle class="dot" cx="16" cy="16" r="1.8"/></svg></div>
+<div id="boot"><div><pre><span style="animation-delay:.2s">&gt; BOOTING PART//TRACKER</span><span style="animation-delay:.6s">&gt; WARMING SYNTH CORE ........ OK</span><span style="animation-delay:1s">&gt; LOADING REFERENCE PRICES .. OK</span><span style="animation-delay:1.4s">&gt; LINKING OUEDKNISS FEED ...</span></pre><h2>CONNECTING TO MARKET…</h2></div></div>
+<div class="ticker"><div class="track" id="ticker">Loading market feed…</div></div>
+<div class="wrap">
+<header><h1>PART<i>//</i>TRACKER</h1><div class="ctrl"><button class="mbtn" id="music">♪ PLAY SYNTHWAVE</button><input id="vol" type="range" min="0" max="100" value="60" title="Volume"><div class="live"><span class="dot"></span><span id="status">CONNECTING…</span><span class="cd">· NEXT SYNC <b id="cd">--:--</b></span></div></div></header>
+<div class="idx" id="idx"></div>
+<div class="stats">
+  <div class="stat" style="--c:var(--cyan)"><label>Listings</label><b id="s1">–</b><small id="s1b">&nbsp;</small></div>
+  <div class="stat" style="--c:var(--green)"><label>Good deals</label><b id="s2">–</b><small id="s2b">&nbsp;</small></div>
+  <div class="stat" style="--c:var(--pink)"><label>Best vs ref</label><b id="s3">–</b><small id="s3b">&nbsp;</small></div>
+  <div class="stat" style="--c:var(--amber)"><label>Avg vs ref</label><b id="s4">–</b><small id="s4b">&nbsp;</small></div>
+</div>
+<section class="panel" id="tracker">
+  <div class="phead"><h2>&#9672; MY TRACKER <span id="tcount"></span></h2><span><button class="btn" id="texp">&#8681; EXPORT CSV</button> <button class="btn" id="tcheck">&#10227; CHECK AVAILABILITY</button></span></div>
+  <div class="tgrid" id="tgrid"></div>
+  <div class="standby"><div><b>STAND BY</b><span>VERIFYING SAVED LISTINGS</span><i></i></div></div>
+</section>
+<section class="panel" id="watch"><div class="phead"><h2>&#9672; WATCHLIST <span id="wcount"></span></h2></div>
+  <div class="wrow"><input id="wpart" placeholder="part e.g. rtx 3060" size="18"><input id="wmax" type="number" placeholder="max $" style="width:90px"><button class="btn" id="wadd">+ WATCH</button><span class="wrow" id="wlist"></span></div></section>
+<div class="tabs" id="tabs"></div>
+<div class="tools">
+  <input id="q" type="search" placeholder="Search listings…   (press / to focus, Esc to clear)" autocomplete="off" spellcheck="false" aria-label="Search listings">
+  <label>DZD/$ <input id="rate" type="number"></label>
+  <select id="sort"><option value="ratio">Sort: best deal</option><option value="usd">Sort: price ↑</option><option value="new">Sort: newest</option></select>
+  <select id="filter"><option value="all">All verdicts</option><option value="good">Good deals</option><option value="suspicious">Too cheap (scam check)</option><option value="known">Has reference</option></select>
+  <label><input type="checkbox" id="imgs" checked> Images</label>
+  <label class="pf"><input id="pmin" type="number" placeholder="min"> &ndash; <input id="pmax" type="number" placeholder="max"> <select id="punit"><option value="USD">USD</option><option value="DA">DZD</option></select></label>
+  <button class="btn" id="clrnew" title="Remove the NEW tag from every listing">&#10003; CLEAR NEW</button>
+  <button class="btn" id="refresh"><span class="ic">⟳</span> REFRESH</button>
+</div>
+<div class="desk"><div><div class="list" id="list"></div>
+<p class="empty" id="empty" hidden></p></div><aside class="movers" id="movers"></aside></div>
+</div>
+<div id="web"></div>
+<div class="banner" id="banner"></div>
+<div class="cbar" id="cbar"><button class="btn" id="copen">&#8644; COMPARE (<span id="ccount">0</span>)</button></div>
+<div id="cmp"><div class="chead"><h2>COMPARE</h2><span><button class="btn" id="ccopy">COPY AS TEXT</button> <button class="btn" id="cclose">&#10005; CLOSE</button></span></div><div class="ccols" id="ccols"></div></div>
+<aside id="yt" aria-label="Mini player">
+  <button class="yhandle" id="yhandle" aria-expanded="false" aria-controls="ypanel" title="Mini player"><span class="yeq"><i></i><i></i><i></i></span><span class="ylbl">PLAYER</span><svg class="yarr" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2L4 6l4 4"/></svg></button>
+  <div class="ypanel" id="ypanel" inert>
+    <div class="phead"><h2>&#9672; MINI PLAYER</h2><button class="btn" id="yhide">HIDE &#9656;</button></div>
+    <div class="yvid"><div id="ytp"></div><div class="ynosig"><div><b>NO SIGNAL</b><span>PASTE A YOUTUBE LINK</span><i></i></div></div></div>
+    <div class="ynow"><b id="ytitle">Nothing loaded</b><small id="yauthor">&nbsp;</small></div>
+    <div class="yseek"><span id="ycur">0:00</span><input id="yseek" type="range" min="0" max="1000" value="0" aria-label="Seek"><span id="ydur">0:00</span></div>
+    <div class="yctl">
+      <button class="btn" id="yprev" title="Previous"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+      <button class="mbtn" id="yplay" title="Play / pause"><span class="iplay"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="ip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+      <button class="btn" id="ynext" title="Next"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM4 6l10.5 6L4 18z"/></svg></button>
+    </div>
+    <div class="yadd"><input id="yurl" placeholder="paste a YouTube link…" autocomplete="off" spellcheck="false"><button class="btn" id="ygo">&#9654; PLAY</button><button class="btn" id="yq1">+ ADD</button></div>
+    <div class="yqh"><span>&#9672; QUEUE <span id="ycount"></span></span></div>
+    <div class="yq" id="yq"></div>
+  </div>
+</aside>
+<div class="news"><div class="tag">NEWS</div><div class="viewport"><div class="ntrack" id="ntrack"></div></div></div>
+<script src="/app.js"></script></body></html>

@@ -1,0 +1,2097 @@
+{
+ "_note": "Reference prices in USD, fetched from a database. Not actually live (to be implemented?)",
+ "usdToDzd": 240,
+ "items": [
+  {
+   "category": "gpu",
+   "name": "GT 710",
+   "match": "gt710",
+   "usd": 45,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GT 730",
+   "match": "gt730",
+   "usd": 60,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GT 1030",
+   "match": "gt1030",
+   "usd": 80,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 750 Ti",
+   "match": "gtx750ti",
+   "usd": 149,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 950",
+   "match": "gtx950",
+   "usd": 159,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 960",
+   "match": "gtx960",
+   "usd": 199,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 970",
+   "match": "gtx970",
+   "usd": 329,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 980",
+   "match": "gtx980",
+   "usd": 549,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 980 Ti",
+   "match": "gtx980ti",
+   "usd": 649,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1050",
+   "match": "gtx1050",
+   "usd": 109,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1050 Ti",
+   "match": "gtx1050ti",
+   "usd": 139,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1060",
+   "match": "gtx1060",
+   "usd": 249,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1070",
+   "match": "gtx1070",
+   "usd": 379,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1070 Ti",
+   "match": "gtx1070ti",
+   "usd": 449,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1080",
+   "match": "gtx1080",
+   "usd": 599,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1080 Ti",
+   "match": "gtx1080ti",
+   "usd": 699,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1650",
+   "match": "gtx1650",
+   "usd": 149,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1650 Super",
+   "match": "gtx1650super",
+   "usd": 159,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1660",
+   "match": "gtx1660",
+   "usd": 219,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1660 Super",
+   "match": "gtx1660super",
+   "usd": 229,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "GTX 1660 Ti",
+   "match": "gtx1660ti",
+   "usd": 279,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2060",
+   "match": "rtx2060",
+   "usd": 349,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2060 Super",
+   "match": "rtx2060super",
+   "usd": 399,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2070",
+   "match": "rtx2070",
+   "usd": 499,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2070 Super",
+   "match": "rtx2070super",
+   "usd": 499,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2080",
+   "match": "rtx2080",
+   "usd": 699,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2080 Super",
+   "match": "rtx2080super",
+   "usd": 699,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 2080 Ti",
+   "match": "rtx2080ti",
+   "usd": 999,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 460",
+   "match": "rx460",
+   "usd": 109,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 470",
+   "match": "rx470",
+   "usd": 179,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 480",
+   "match": "rx480",
+   "usd": 199,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 550",
+   "match": "rx550",
+   "usd": 79,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 560",
+   "match": "rx560",
+   "usd": 99,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 570",
+   "match": "rx570",
+   "usd": 169,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 580",
+   "match": "rx580",
+   "usd": 229,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 590",
+   "match": "rx590",
+   "usd": 279,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX Vega 56",
+   "match": "rxvega56",
+   "usd": 399,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX Vega 64",
+   "match": "rxvega64",
+   "usd": 499,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 5500 XT",
+   "match": "rx5500xt",
+   "usd": 169,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 5600 XT",
+   "match": "rx5600xt",
+   "usd": 279,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 5700",
+   "match": "rx5700",
+   "usd": 349,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RX 5700 XT",
+   "match": "rx5700xt",
+   "usd": 399,
+   "legacy": true
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3050",
+   "match": "rtx3050",
+   "usd": 249
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3060",
+   "match": "rtx3060",
+   "usd": 329
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3060 Ti",
+   "match": "rtx3060ti",
+   "usd": 399
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3070",
+   "match": "rtx3070",
+   "usd": 499
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3070 Ti",
+   "match": "rtx3070ti",
+   "usd": 599
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3080",
+   "match": "rtx3080",
+   "usd": 699
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3080 Ti",
+   "match": "rtx3080ti",
+   "usd": 1199
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3090",
+   "match": "rtx3090",
+   "usd": 1499
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 3090 Ti",
+   "match": "rtx3090ti",
+   "usd": 1999
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4060",
+   "match": "rtx4060",
+   "usd": 299
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4060 Ti",
+   "match": "rtx4060ti",
+   "usd": 399
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4070",
+   "match": "rtx4070",
+   "usd": 599
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4070 Super",
+   "match": "rtx4070super",
+   "usd": 599
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4070 Ti",
+   "match": "rtx4070ti",
+   "usd": 799
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4070 Ti Super",
+   "match": "rtx4070tisuper",
+   "usd": 799
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4080",
+   "match": "rtx4080",
+   "usd": 1199
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4080 Super",
+   "match": "rtx4080super",
+   "usd": 999
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 4090",
+   "match": "rtx4090",
+   "usd": 1599
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5050",
+   "match": "rtx5050",
+   "usd": 249
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5060",
+   "match": "rtx5060",
+   "usd": 299
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5060 Ti",
+   "match": "rtx5060ti",
+   "usd": 379
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5070",
+   "match": "rtx5070",
+   "usd": 549
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5070 Ti",
+   "match": "rtx5070ti",
+   "usd": 749
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5080",
+   "match": "rtx5080",
+   "usd": 999
+  },
+  {
+   "category": "gpu",
+   "name": "RTX 5090",
+   "match": "rtx5090",
+   "usd": 1999
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6400",
+   "match": "rx6400",
+   "usd": 159
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6500 XT",
+   "match": "rx6500xt",
+   "usd": 199
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6600",
+   "match": "rx6600",
+   "usd": 329
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6600 XT",
+   "match": "rx6600xt",
+   "usd": 379
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6650 XT",
+   "match": "rx6650xt",
+   "usd": 399
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6700 XT",
+   "match": "rx6700xt",
+   "usd": 479
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6750 XT",
+   "match": "rx6750xt",
+   "usd": 549
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6800",
+   "match": "rx6800",
+   "usd": 579
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6800 XT",
+   "match": "rx6800xt",
+   "usd": 649
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6900 XT",
+   "match": "rx6900xt",
+   "usd": 999
+  },
+  {
+   "category": "gpu",
+   "name": "RX 6950 XT",
+   "match": "rx6950xt",
+   "usd": 1099
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7600",
+   "match": "rx7600",
+   "usd": 269
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7600 XT",
+   "match": "rx7600xt",
+   "usd": 329
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7700 XT",
+   "match": "rx7700xt",
+   "usd": 449
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7800 XT",
+   "match": "rx7800xt",
+   "usd": 499
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7900 GRE",
+   "match": "rx7900gre",
+   "usd": 549
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7900 XT",
+   "match": "rx7900xt",
+   "usd": 899
+  },
+  {
+   "category": "gpu",
+   "name": "RX 7900 XTX",
+   "match": "rx7900xtx",
+   "usd": 999
+  },
+  {
+   "category": "gpu",
+   "name": "RX 9060 XT",
+   "match": "rx9060xt",
+   "usd": 299
+  },
+  {
+   "category": "gpu",
+   "name": "RX 9070",
+   "match": "rx9070",
+   "usd": 549
+  },
+  {
+   "category": "gpu",
+   "name": "RX 9070 XT",
+   "match": "rx9070xt",
+   "usd": 599
+  },
+  {
+   "category": "gpu",
+   "name": "Arc A380",
+   "match": "arca380",
+   "usd": 139
+  },
+  {
+   "category": "gpu",
+   "name": "Arc A580",
+   "match": "arca580",
+   "usd": 179
+  },
+  {
+   "category": "gpu",
+   "name": "Arc A750",
+   "match": "arca750",
+   "usd": 289
+  },
+  {
+   "category": "gpu",
+   "name": "Arc A770",
+   "match": "arca770",
+   "usd": 329
+  },
+  {
+   "category": "gpu",
+   "name": "Arc B570",
+   "match": "arcb570",
+   "usd": 219
+  },
+  {
+   "category": "gpu",
+   "name": "Arc B580",
+   "match": "arcb580",
+   "usd": 249
+  },
+  {
+   "category": "cpu",
+   "name": "i3-2100",
+   "match": "i32100",
+   "usd": 117,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-2400",
+   "match": "i52400",
+   "usd": 184,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-2500K",
+   "match": "i52500k",
+   "usd": 216,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-2600K",
+   "match": "i72600k",
+   "usd": 317,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-3220",
+   "match": "i33220",
+   "usd": 117,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-3470",
+   "match": "i53470",
+   "usd": 184,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-3570K",
+   "match": "i53570k",
+   "usd": 212,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-3770K",
+   "match": "i73770k",
+   "usd": 332,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-4130",
+   "match": "i34130",
+   "usd": 122,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-4460",
+   "match": "i54460",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-4570",
+   "match": "i54570",
+   "usd": 192,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-4590",
+   "match": "i54590",
+   "usd": 192,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-4690K",
+   "match": "i54690k",
+   "usd": 242,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-4770K",
+   "match": "i74770k",
+   "usd": 339,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-4790K",
+   "match": "i74790k",
+   "usd": 339,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-6100",
+   "match": "i36100",
+   "usd": 117,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-6400",
+   "match": "i56400",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-6500",
+   "match": "i56500",
+   "usd": 192,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-6600",
+   "match": "i56600",
+   "usd": 213,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-6600K",
+   "match": "i56600k",
+   "usd": 243,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-6700",
+   "match": "i76700",
+   "usd": 303,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-6700K",
+   "match": "i76700k",
+   "usd": 339,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-7100",
+   "match": "i37100",
+   "usd": 117,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-7400",
+   "match": "i57400",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-7500",
+   "match": "i57500",
+   "usd": 192,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-7600",
+   "match": "i57600",
+   "usd": 213,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-7600K",
+   "match": "i57600k",
+   "usd": 242,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-7700",
+   "match": "i77700",
+   "usd": 312,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-7700K",
+   "match": "i77700k",
+   "usd": 339,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-8100",
+   "match": "i38100",
+   "usd": 117,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-8350K",
+   "match": "i38350k",
+   "usd": 168,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-8400",
+   "match": "i58400",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-8500",
+   "match": "i58500",
+   "usd": 192,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-8600K",
+   "match": "i58600k",
+   "usd": 257,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-8700",
+   "match": "i78700",
+   "usd": 303,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-8700K",
+   "match": "i78700k",
+   "usd": 359,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-9100",
+   "match": "i39100",
+   "usd": 122,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-9100F",
+   "match": "i39100f",
+   "usd": 79,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-9400",
+   "match": "i59400",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-9400F",
+   "match": "i59400f",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-9600K",
+   "match": "i59600k",
+   "usd": 262,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-9700",
+   "match": "i79700",
+   "usd": 323,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-9700K",
+   "match": "i79700k",
+   "usd": 374,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i9-9900K",
+   "match": "i99900k",
+   "usd": 488,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-10100",
+   "match": "i310100",
+   "usd": 122,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i3-10100F",
+   "match": "i310100f",
+   "usd": 79,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-10400",
+   "match": "i510400",
+   "usd": 182,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-10400F",
+   "match": "i510400f",
+   "usd": 157,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-10600K",
+   "match": "i510600k",
+   "usd": 262,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-10700",
+   "match": "i710700",
+   "usd": 323,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-10700F",
+   "match": "i710700f",
+   "usd": 298,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i7-10700K",
+   "match": "i710700k",
+   "usd": 374,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i9-10900",
+   "match": "i910900",
+   "usd": 439,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i9-10900K",
+   "match": "i910900k",
+   "usd": 488,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "i5-11400",
+   "match": "i511400",
+   "usd": 182
+  },
+  {
+   "category": "cpu",
+   "name": "i5-11400F",
+   "match": "i511400f",
+   "usd": 157
+  },
+  {
+   "category": "cpu",
+   "name": "i5-11600K",
+   "match": "i511600k",
+   "usd": 262
+  },
+  {
+   "category": "cpu",
+   "name": "i7-11700",
+   "match": "i711700",
+   "usd": 323
+  },
+  {
+   "category": "cpu",
+   "name": "i7-11700K",
+   "match": "i711700k",
+   "usd": 399
+  },
+  {
+   "category": "cpu",
+   "name": "i9-11900K",
+   "match": "i911900k",
+   "usd": 539
+  },
+  {
+   "category": "cpu",
+   "name": "i3-12100",
+   "match": "i312100",
+   "usd": 122
+  },
+  {
+   "category": "cpu",
+   "name": "i3-12100F",
+   "match": "i312100f",
+   "usd": 97
+  },
+  {
+   "category": "cpu",
+   "name": "i5-12400",
+   "match": "i512400",
+   "usd": 182
+  },
+  {
+   "category": "cpu",
+   "name": "i5-12400F",
+   "match": "i512400f",
+   "usd": 167
+  },
+  {
+   "category": "cpu",
+   "name": "i5-12600K",
+   "match": "i512600k",
+   "usd": 289
+  },
+  {
+   "category": "cpu",
+   "name": "i5-12600KF",
+   "match": "i512600kf",
+   "usd": 264
+  },
+  {
+   "category": "cpu",
+   "name": "i7-12700",
+   "match": "i712700",
+   "usd": 339
+  },
+  {
+   "category": "cpu",
+   "name": "i7-12700F",
+   "match": "i712700f",
+   "usd": 314
+  },
+  {
+   "category": "cpu",
+   "name": "i7-12700K",
+   "match": "i712700k",
+   "usd": 409
+  },
+  {
+   "category": "cpu",
+   "name": "i9-12900K",
+   "match": "i912900k",
+   "usd": 589
+  },
+  {
+   "category": "cpu",
+   "name": "i9-12900KF",
+   "match": "i912900kf",
+   "usd": 564
+  },
+  {
+   "category": "cpu",
+   "name": "i3-13100",
+   "match": "i313100",
+   "usd": 134
+  },
+  {
+   "category": "cpu",
+   "name": "i3-13100F",
+   "match": "i313100f",
+   "usd": 109
+  },
+  {
+   "category": "cpu",
+   "name": "i5-13400",
+   "match": "i513400",
+   "usd": 221
+  },
+  {
+   "category": "cpu",
+   "name": "i5-13400F",
+   "match": "i513400f",
+   "usd": 196
+  },
+  {
+   "category": "cpu",
+   "name": "i5-13600K",
+   "match": "i513600k",
+   "usd": 319
+  },
+  {
+   "category": "cpu",
+   "name": "i5-13600KF",
+   "match": "i513600kf",
+   "usd": 294
+  },
+  {
+   "category": "cpu",
+   "name": "i7-13700",
+   "match": "i713700",
+   "usd": 384
+  },
+  {
+   "category": "cpu",
+   "name": "i7-13700F",
+   "match": "i713700f",
+   "usd": 359
+  },
+  {
+   "category": "cpu",
+   "name": "i7-13700K",
+   "match": "i713700k",
+   "usd": 409
+  },
+  {
+   "category": "cpu",
+   "name": "i7-13700KF",
+   "match": "i713700kf",
+   "usd": 384
+  },
+  {
+   "category": "cpu",
+   "name": "i9-13900K",
+   "match": "i913900k",
+   "usd": 589
+  },
+  {
+   "category": "cpu",
+   "name": "i9-13900KF",
+   "match": "i913900kf",
+   "usd": 564
+  },
+  {
+   "category": "cpu",
+   "name": "i3-14100",
+   "match": "i314100",
+   "usd": 134
+  },
+  {
+   "category": "cpu",
+   "name": "i5-14400",
+   "match": "i514400",
+   "usd": 221
+  },
+  {
+   "category": "cpu",
+   "name": "i5-14400F",
+   "match": "i514400f",
+   "usd": 196
+  },
+  {
+   "category": "cpu",
+   "name": "i5-14600K",
+   "match": "i514600k",
+   "usd": 319
+  },
+  {
+   "category": "cpu",
+   "name": "i5-14600KF",
+   "match": "i514600kf",
+   "usd": 294
+  },
+  {
+   "category": "cpu",
+   "name": "i7-14700",
+   "match": "i714700",
+   "usd": 384
+  },
+  {
+   "category": "cpu",
+   "name": "i7-14700K",
+   "match": "i714700k",
+   "usd": 409
+  },
+  {
+   "category": "cpu",
+   "name": "i7-14700KF",
+   "match": "i714700kf",
+   "usd": 384
+  },
+  {
+   "category": "cpu",
+   "name": "i9-14900K",
+   "match": "i914900k",
+   "usd": 589
+  },
+  {
+   "category": "cpu",
+   "name": "i9-14900KF",
+   "match": "i914900kf",
+   "usd": 564
+  },
+  {
+   "category": "cpu",
+   "name": "Core Ultra 5 245K",
+   "match": "coreultra5245k",
+   "usd": 309
+  },
+  {
+   "category": "cpu",
+   "name": "Core Ultra 7 265K",
+   "match": "coreultra7265k",
+   "usd": 394
+  },
+  {
+   "category": "cpu",
+   "name": "Core Ultra 9 285K",
+   "match": "coreultra9285k",
+   "usd": 589
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 3 1200",
+   "match": [
+    "ryzen31200",
+    "r31200"
+   ],
+   "usd": 109,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 3 1300X",
+   "match": [
+    "ryzen31300x",
+    "r31300x"
+   ],
+   "usd": 129,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 3 2200G",
+   "match": [
+    "ryzen32200g",
+    "r32200g"
+   ],
+   "usd": 99,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 3 3100",
+   "match": [
+    "ryzen33100",
+    "r33100"
+   ],
+   "usd": 99,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 3 3200G",
+   "match": [
+    "ryzen33200g",
+    "r33200g"
+   ],
+   "usd": 99,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 1400",
+   "match": [
+    "ryzen51400",
+    "r51400"
+   ],
+   "usd": 169,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 1500X",
+   "match": [
+    "ryzen51500x",
+    "r51500x"
+   ],
+   "usd": 189,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 1600",
+   "match": [
+    "ryzen51600",
+    "r51600"
+   ],
+   "usd": 219,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 1600X",
+   "match": [
+    "ryzen51600x",
+    "r51600x"
+   ],
+   "usd": 249,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 2400G",
+   "match": [
+    "ryzen52400g",
+    "r52400g"
+   ],
+   "usd": 169,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 2600",
+   "match": [
+    "ryzen52600",
+    "r52600"
+   ],
+   "usd": 199,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 2600X",
+   "match": [
+    "ryzen52600x",
+    "r52600x"
+   ],
+   "usd": 229,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 3400G",
+   "match": [
+    "ryzen53400g",
+    "r53400g"
+   ],
+   "usd": 149,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 3500X",
+   "match": [
+    "ryzen53500x",
+    "r53500x"
+   ],
+   "usd": 149,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 3600",
+   "match": [
+    "ryzen53600",
+    "r53600"
+   ],
+   "usd": 199,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 3600X",
+   "match": [
+    "ryzen53600x",
+    "r53600x"
+   ],
+   "usd": 249,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 1700",
+   "match": [
+    "ryzen71700",
+    "r71700"
+   ],
+   "usd": 329,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 1700X",
+   "match": [
+    "ryzen71700x",
+    "r71700x"
+   ],
+   "usd": 399,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 1800X",
+   "match": [
+    "ryzen71800x",
+    "r71800x"
+   ],
+   "usd": 499,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 2700",
+   "match": [
+    "ryzen72700",
+    "r72700"
+   ],
+   "usd": 299,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 2700X",
+   "match": [
+    "ryzen72700x",
+    "r72700x"
+   ],
+   "usd": 329,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 3700X",
+   "match": [
+    "ryzen73700x",
+    "r73700x"
+   ],
+   "usd": 329,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 3800X",
+   "match": [
+    "ryzen73800x",
+    "r73800x"
+   ],
+   "usd": 399,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 3900X",
+   "match": [
+    "ryzen93900x",
+    "r93900x"
+   ],
+   "usd": 499,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 3950X",
+   "match": [
+    "ryzen93950x",
+    "r93950x"
+   ],
+   "usd": 749,
+   "legacy": true
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 3 4100",
+   "match": [
+    "ryzen34100",
+    "r34100"
+   ],
+   "usd": 99
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 4500",
+   "match": [
+    "ryzen54500",
+    "r54500"
+   ],
+   "usd": 129
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 5500",
+   "match": [
+    "ryzen55500",
+    "r55500"
+   ],
+   "usd": 159
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 5600",
+   "match": [
+    "ryzen55600",
+    "r55600"
+   ],
+   "usd": 199
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 5600G",
+   "match": [
+    "ryzen55600g",
+    "r55600g"
+   ],
+   "usd": 259
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 5600GT",
+   "match": [
+    "ryzen55600gt",
+    "r55600gt"
+   ],
+   "usd": 140
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 5600X",
+   "match": [
+    "ryzen55600x",
+    "r55600x"
+   ],
+   "usd": 299
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 7500F",
+   "match": [
+    "ryzen57500f",
+    "r57500f"
+   ],
+   "usd": 179
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 7600",
+   "match": [
+    "ryzen57600",
+    "r57600"
+   ],
+   "usd": 229
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 7600X",
+   "match": [
+    "ryzen57600x",
+    "r57600x"
+   ],
+   "usd": 299
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 8400F",
+   "match": [
+    "ryzen58400f",
+    "r58400f"
+   ],
+   "usd": 169
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 8500G",
+   "match": [
+    "ryzen58500g",
+    "r58500g"
+   ],
+   "usd": 179
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 8600G",
+   "match": [
+    "ryzen58600g",
+    "r58600g"
+   ],
+   "usd": 229
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 5 9600X",
+   "match": [
+    "ryzen59600x",
+    "r59600x"
+   ],
+   "usd": 279
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 5700",
+   "match": [
+    "ryzen75700",
+    "r75700"
+   ],
+   "usd": 175
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 5700G",
+   "match": [
+    "ryzen75700g",
+    "r75700g"
+   ],
+   "usd": 359
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 5700X",
+   "match": [
+    "ryzen75700x",
+    "r75700x"
+   ],
+   "usd": 299
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 5700X3D",
+   "match": [
+    "ryzen75700x3d",
+    "r75700x3d"
+   ],
+   "usd": 249
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 5800X",
+   "match": [
+    "ryzen75800x",
+    "r75800x"
+   ],
+   "usd": 449
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 5800X3D",
+   "match": [
+    "ryzen75800x3d",
+    "r75800x3d"
+   ],
+   "usd": 449
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 7700",
+   "match": [
+    "ryzen77700",
+    "r77700"
+   ],
+   "usd": 329
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 7700X",
+   "match": [
+    "ryzen77700x",
+    "r77700x"
+   ],
+   "usd": 399
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 7800X3D",
+   "match": [
+    "ryzen77800x3d",
+    "r77800x3d"
+   ],
+   "usd": 449
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 8700G",
+   "match": [
+    "ryzen78700g",
+    "r78700g"
+   ],
+   "usd": 329
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 9700X",
+   "match": [
+    "ryzen79700x",
+    "r79700x"
+   ],
+   "usd": 359
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 7 9800X3D",
+   "match": [
+    "ryzen79800x3d",
+    "r79800x3d"
+   ],
+   "usd": 479
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 5900X",
+   "match": [
+    "ryzen95900x",
+    "r95900x"
+   ],
+   "usd": 549
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 5950X",
+   "match": [
+    "ryzen95950x",
+    "r95950x"
+   ],
+   "usd": 799
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 7900",
+   "match": [
+    "ryzen97900",
+    "r97900"
+   ],
+   "usd": 429
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 7900X",
+   "match": [
+    "ryzen97900x",
+    "r97900x"
+   ],
+   "usd": 549
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 7950X",
+   "match": [
+    "ryzen97950x",
+    "r97950x"
+   ],
+   "usd": 699
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 7950X3D",
+   "match": [
+    "ryzen97950x3d",
+    "r97950x3d"
+   ],
+   "usd": 699
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 9900X",
+   "match": [
+    "ryzen99900x",
+    "r99900x"
+   ],
+   "usd": 499
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 9950X",
+   "match": [
+    "ryzen99950x",
+    "r99950x"
+   ],
+   "usd": 649
+  },
+  {
+   "category": "cpu",
+   "name": "Ryzen 9 9950X3D",
+   "match": [
+    "ryzen99950x3d",
+    "r99950x3d"
+   ],
+   "usd": 699
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 2GB",
+   "key": "ram-ddr3-2",
+   "usd": 8,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 2GB (laptop SODIMM)",
+   "key": "ram-ddr3-2-sodimm",
+   "usd": 9,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 4GB",
+   "key": "ram-ddr3-4",
+   "usd": 12,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 4GB (laptop SODIMM)",
+   "key": "ram-ddr3-4-sodimm",
+   "usd": 13,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 8GB",
+   "key": "ram-ddr3-8",
+   "usd": 20,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 8GB (laptop SODIMM)",
+   "key": "ram-ddr3-8-sodimm",
+   "usd": 22,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 16GB",
+   "key": "ram-ddr3-16",
+   "usd": 35,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR3 16GB (laptop SODIMM)",
+   "key": "ram-ddr3-16-sodimm",
+   "usd": 38,
+   "legacy": true
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 4GB",
+   "key": "ram-ddr4-4",
+   "usd": 12
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 4GB (laptop SODIMM)",
+   "key": "ram-ddr4-4-sodimm",
+   "usd": 13
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 8GB",
+   "key": "ram-ddr4-8",
+   "usd": 22
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 8GB (laptop SODIMM)",
+   "key": "ram-ddr4-8-sodimm",
+   "usd": 24
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 16GB",
+   "key": "ram-ddr4-16",
+   "usd": 40
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 16GB (laptop SODIMM)",
+   "key": "ram-ddr4-16-sodimm",
+   "usd": 44
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 32GB",
+   "key": "ram-ddr4-32",
+   "usd": 80
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 32GB (laptop SODIMM)",
+   "key": "ram-ddr4-32-sodimm",
+   "usd": 88
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 64GB",
+   "key": "ram-ddr4-64",
+   "usd": 160
+  },
+  {
+   "category": "ram",
+   "name": "DDR4 64GB (laptop SODIMM)",
+   "key": "ram-ddr4-64-sodimm",
+   "usd": 176
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 8GB",
+   "key": "ram-ddr5-8",
+   "usd": 30
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 8GB (laptop SODIMM)",
+   "key": "ram-ddr5-8-sodimm",
+   "usd": 33
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 16GB",
+   "key": "ram-ddr5-16",
+   "usd": 60
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 16GB (laptop SODIMM)",
+   "key": "ram-ddr5-16-sodimm",
+   "usd": 66
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 32GB",
+   "key": "ram-ddr5-32",
+   "usd": 110
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 32GB (laptop SODIMM)",
+   "key": "ram-ddr5-32-sodimm",
+   "usd": 121
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 48GB",
+   "key": "ram-ddr5-48",
+   "usd": 160
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 48GB (laptop SODIMM)",
+   "key": "ram-ddr5-48-sodimm",
+   "usd": 176
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 64GB",
+   "key": "ram-ddr5-64",
+   "usd": 210
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 64GB (laptop SODIMM)",
+   "key": "ram-ddr5-64-sodimm",
+   "usd": 231
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 96GB",
+   "key": "ram-ddr5-96",
+   "usd": 320
+  },
+  {
+   "category": "ram",
+   "name": "DDR5 96GB (laptop SODIMM)",
+   "key": "ram-ddr5-96-sodimm",
+   "usd": 352
+  },
+  {
+   "category": "ssd",
+   "name": "NVMe 128GB",
+   "key": "ssd-nvme-128",
+   "usd": 20
+  },
+  {
+   "category": "ssd",
+   "name": "NVMe 256GB",
+   "key": "ssd-nvme-256",
+   "usd": 28
+  },
+  {
+   "category": "ssd",
+   "name": "NVMe 512GB",
+   "key": "ssd-nvme-512",
+   "usd": 40
+  },
+  {
+   "category": "ssd",
+   "name": "NVMe 1TB",
+   "key": "ssd-nvme-1000",
+   "usd": 65
+  },
+  {
+   "category": "ssd",
+   "name": "NVMe 2TB",
+   "key": "ssd-nvme-2000",
+   "usd": 120
+  },
+  {
+   "category": "ssd",
+   "name": "NVMe 4TB",
+   "key": "ssd-nvme-4000",
+   "usd": 250
+  },
+  {
+   "category": "ssd",
+   "name": "SATA SSD 128GB",
+   "key": "ssd-sata-128",
+   "usd": 18
+  },
+  {
+   "category": "ssd",
+   "name": "SATA SSD 256GB",
+   "key": "ssd-sata-256",
+   "usd": 25
+  },
+  {
+   "category": "ssd",
+   "name": "SATA SSD 512GB",
+   "key": "ssd-sata-512",
+   "usd": 38
+  },
+  {
+   "category": "ssd",
+   "name": "SATA SSD 1TB",
+   "key": "ssd-sata-1000",
+   "usd": 60
+  },
+  {
+   "category": "ssd",
+   "name": "SATA SSD 2TB",
+   "key": "ssd-sata-2000",
+   "usd": 110
+  },
+  {
+   "category": "ssd",
+   "name": "SATA SSD 4TB",
+   "key": "ssd-sata-4000",
+   "usd": 230
+  },
+  {
+   "category": "ssd",
+   "name": "HDD 500GB",
+   "key": "hdd-500",
+   "usd": 25
+  },
+  {
+   "category": "ssd",
+   "name": "HDD 1TB",
+   "key": "hdd-1000",
+   "usd": 40
+  },
+  {
+   "category": "ssd",
+   "name": "HDD 2TB",
+   "key": "hdd-2000",
+   "usd": 55
+  },
+  {
+   "category": "ssd",
+   "name": "HDD 4TB",
+   "key": "hdd-4000",
+   "usd": 85
+  },
+  {
+   "category": "ssd",
+   "name": "HDD 8TB",
+   "key": "hdd-8000",
+   "usd": 150
+  }
+ ]
+}
